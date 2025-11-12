@@ -1,0 +1,35 @@
+{
+  "development": {
+    "username": "root",
+    "password": "inmortal66",
+    "database": "ecommerce_local", 
+    "host": "localhost",
+    "port": 3306,
+    "dialect": "mysql",
+    "logging": false,
+    "timezone": "-06:00",
+    "define": {
+      "charset": "utf8",
+      "collate": "utf8_general_ci"
+    }
+  },
+  "test": {
+    "username": "root",
+    "password": "inmortal66",
+    "database": "ecommerce_test",
+    "host": "localhost", 
+    "port": 3306,
+    "dialect": "mysql",
+    "logging": false
+  },
+  "production": {
+    "username": "root",
+    "password": null,
+    "database": "ecommerce_production",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "dialect": "mysql",
+    "use_env_variable": "DATABASE_URL",
+    "logging": false
+  }
+}
